@@ -1,8 +1,8 @@
 {
-  "version": 78,
-  "zip": "WulfProtocol-update-78.zip",
-  "sha256": "9323b371c042a4b2e0ae7b01903ef300f2e321ff1f92801d3047178466fcbb7f",
-  "notes": "Update\ninventory fix",
+  "version": 79,
+  "zip": "WulfProtocol-update-79.zip",
+  "sha256": "a206d9c188fe97b2a2a8ee40f07df1d2854e095746ffb3227ae090870e4d9cce",
+  "notes": "Update\nhot fix",
   "release": {
     "codename": "MOONRISE",
     "status": "BETA",
